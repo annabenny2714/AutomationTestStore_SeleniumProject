@@ -1,0 +1,926 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="59" passed="59" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-06T11:20:21 IST" name="Suite" finished-at="2026-06-06T11:21:32 IST" duration-ms="71017">
+    <groups>
+    </groups>
+    <test started-at="2026-06-06T11:20:21 IST" name="Test" finished-at="2026-06-06T11:21:32 IST" duration-ms="71017">
+      <class name="test.RegisterTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:21 IST" name="setup" finished-at="2026-06-06T11:20:31 IST" duration-ms="10624" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:31 IST" name="mthd" finished-at="2026-06-06T11:20:32 IST" duration-ms="197" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.RegisterTest.openRegisterPage()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="openRegisterPage()[pri:1, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:32 IST" name="openRegisterPage" finished-at="2026-06-06T11:20:34 IST" duration-ms="2116" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openRegisterPage -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:34 IST" name="mthd" finished-at="2026-06-06T11:20:34 IST" duration-ms="14" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.RegisterTest.enterFirstName()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="enterFirstName()[pri:2, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:34 IST" name="enterFirstName" finished-at="2026-06-06T11:20:34 IST" duration-ms="424" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enterFirstName -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:34 IST" name="mthd" finished-at="2026-06-06T11:20:34 IST" duration-ms="22" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.RegisterTest.enterLastName()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="enterLastName()[pri:3, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:34 IST" name="enterLastName" finished-at="2026-06-06T11:20:34 IST" duration-ms="267" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enterLastName -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:34 IST" name="mthd" finished-at="2026-06-06T11:20:34 IST" duration-ms="23" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.RegisterTest.enterEmail()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="enterEmail()[pri:4, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:34 IST" name="enterEmail" finished-at="2026-06-06T11:20:35 IST" duration-ms="338" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enterEmail -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:35 IST" name="mthd" finished-at="2026-06-06T11:20:35 IST" duration-ms="6" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.RegisterTest.enterTelephone()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="enterTelephone()[pri:5, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:35 IST" name="enterTelephone" finished-at="2026-06-06T11:20:35 IST" duration-ms="281" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enterTelephone -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:35 IST" name="mthd" finished-at="2026-06-06T11:20:35 IST" duration-ms="10" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.RegisterTest.enterfax()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="enterfax()[pri:6, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:35 IST" name="enterfax" finished-at="2026-06-06T11:20:35 IST" duration-ms="326" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enterfax -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:35 IST" name="mthd" finished-at="2026-06-06T11:20:35 IST" duration-ms="9" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.RegisterTest.entercompany()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="entercompany()[pri:7, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:35 IST" name="entercompany" finished-at="2026-06-06T11:20:36 IST" duration-ms="303" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- entercompany -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:36 IST" name="mthd" finished-at="2026-06-06T11:20:36 IST" duration-ms="11" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.RegisterTest.enterAddress1()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="enterAddress1()[pri:8, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:36 IST" name="enterAddress1" finished-at="2026-06-06T11:20:36 IST" duration-ms="384" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enterAddress1 -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:36 IST" name="mthd" finished-at="2026-06-06T11:20:36 IST" duration-ms="6" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.RegisterTest.enterAddress2()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="enterAddress2()[pri:9, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:36 IST" name="enterAddress2" finished-at="2026-06-06T11:20:36 IST" duration-ms="342" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enterAddress2 -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:36 IST" name="mthd" finished-at="2026-06-06T11:20:36 IST" duration-ms="6" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.RegisterTest.enterCity()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="enterCity()[pri:10, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:36 IST" name="enterCity" finished-at="2026-06-06T11:20:37 IST" duration-ms="293" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enterCity -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:37 IST" name="mthd" finished-at="2026-06-06T11:20:37 IST" duration-ms="10" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.RegisterTest.selectCountry()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="selectCountry()[pri:10, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:37 IST" name="selectCountry" finished-at="2026-06-06T11:20:38 IST" duration-ms="788" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectCountry -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:38 IST" name="mthd" finished-at="2026-06-06T11:20:38 IST" duration-ms="7" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.RegisterTest.selectRegion()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="selectRegion()[pri:11, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:38 IST" name="selectRegion" finished-at="2026-06-06T11:20:38 IST" duration-ms="696" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectRegion -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:38 IST" name="mthd" finished-at="2026-06-06T11:20:38 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.RegisterTest.enterZipCode()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="enterZipCode()[pri:12, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:38 IST" name="enterZipCode" finished-at="2026-06-06T11:20:39 IST" duration-ms="242" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enterZipCode -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:39 IST" name="mthd" finished-at="2026-06-06T11:20:39 IST" duration-ms="9" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.RegisterTest.enterLoginName()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="enterLoginName()[pri:13, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:39 IST" name="enterLoginName" finished-at="2026-06-06T11:20:39 IST" duration-ms="401" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enterLoginName -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:39 IST" name="mthd" finished-at="2026-06-06T11:20:39 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.RegisterTest.enterPassword()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="enterPassword()[pri:14, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:39 IST" name="enterPassword" finished-at="2026-06-06T11:20:39 IST" duration-ms="213" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enterPassword -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:39 IST" name="mthd" finished-at="2026-06-06T11:20:39 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.RegisterTest.confirmPassword()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="confirmPassword()[pri:15, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:39 IST" name="confirmPassword" finished-at="2026-06-06T11:20:39 IST" duration-ms="166" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- confirmPassword -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:39 IST" name="mthd" finished-at="2026-06-06T11:20:39 IST" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.RegisterTest.subscribeNewsletter()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="subscribeNewsletter()[pri:16, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:39 IST" name="subscribeNewsletter" finished-at="2026-06-06T11:20:40 IST" duration-ms="190" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- subscribeNewsletter -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:40 IST" name="mthd" finished-at="2026-06-06T11:20:40 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.RegisterTest.agreePolicy()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="agreePolicy()[pri:17, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:40 IST" name="agreePolicy" finished-at="2026-06-06T11:20:40 IST" duration-ms="201" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- agreePolicy -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:40 IST" name="mthd" finished-at="2026-06-06T11:20:40 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.RegisterTest.clickContinueButton()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="clickContinueButton()[pri:18, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:40 IST" name="clickContinueButton" finished-at="2026-06-06T11:20:43 IST" duration-ms="3499" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickContinueButton -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:43 IST" name="mthd" finished-at="2026-06-06T11:20:43 IST" duration-ms="6" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.RegisterTest.verifyRegistrationSuccess()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyRegistrationSuccess()[pri:19, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:43 IST" name="verifyRegistrationSuccess" finished-at="2026-06-06T11:20:43 IST" duration-ms="134" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRegistrationSuccess -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:43 IST" name="mthd" finished-at="2026-06-06T11:20:43 IST" duration-ms="6" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.RegisterTest.clickLogOff()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="clickLogOff()[pri:20, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:43 IST" name="clickLogOff" finished-at="2026-06-06T11:20:46 IST" duration-ms="2270" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickLogOff -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:46 IST" name="mthd" finished-at="2026-06-06T11:20:46 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.RegisterTest.clickContinue2()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="clickContinue2()[pri:21, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:20:46 IST" name="clickContinue2" finished-at="2026-06-06T11:20:49 IST" duration-ms="2997" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickContinue2 -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:test.RegisterTest@7f3b84b8]" started-at="2026-06-06T11:21:30 IST" name="teardown" finished-at="2026-06-06T11:21:32 IST" duration-ms="1333" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- test.RegisterTest -->
+      <class name="test.LoginTest">
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.LoginTest@c8c12ac]" started-at="2026-06-06T11:20:52 IST" name="mthd" finished-at="2026-06-06T11:20:52 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.LoginTest.verifyLoginURLTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyLoginURLTest()[pri:1, instance:test.LoginTest@c8c12ac]" started-at="2026-06-06T11:20:52 IST" name="verifyLoginURLTest" finished-at="2026-06-06T11:20:52 IST" duration-ms="43" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginURLTest -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.LoginTest@c8c12ac]" started-at="2026-06-06T11:20:52 IST" name="mthd" finished-at="2026-06-06T11:20:52 IST" duration-ms="6" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.LoginTest.verifyPageTitleTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyPageTitleTest()[pri:2, instance:test.LoginTest@c8c12ac]" started-at="2026-06-06T11:20:52 IST" name="verifyPageTitleTest" finished-at="2026-06-06T11:20:52 IST" duration-ms="139" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPageTitleTest -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.LoginTest@c8c12ac]" started-at="2026-06-06T11:20:52 IST" name="mthd" finished-at="2026-06-06T11:20:52 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.LoginTest.verifyLoginNameVisibleTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyLoginNameVisibleTest()[pri:3, instance:test.LoginTest@c8c12ac]" started-at="2026-06-06T11:20:52 IST" name="verifyLoginNameVisibleTest" finished-at="2026-06-06T11:20:52 IST" duration-ms="89" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginNameVisibleTest -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.LoginTest@c8c12ac]" started-at="2026-06-06T11:20:52 IST" name="mthd" finished-at="2026-06-06T11:20:52 IST" duration-ms="7" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.LoginTest.verifyPasswordVisibleTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyPasswordVisibleTest()[pri:4, instance:test.LoginTest@c8c12ac]" started-at="2026-06-06T11:20:52 IST" name="verifyPasswordVisibleTest" finished-at="2026-06-06T11:20:52 IST" duration-ms="90" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPasswordVisibleTest -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.LoginTest@c8c12ac]" started-at="2026-06-06T11:20:52 IST" name="mthd" finished-at="2026-06-06T11:20:52 IST" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.LoginTest.verifyLoginButtonVisibleTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyLoginButtonVisibleTest()[pri:5, instance:test.LoginTest@c8c12ac]" started-at="2026-06-06T11:20:52 IST" name="verifyLoginButtonVisibleTest" finished-at="2026-06-06T11:20:52 IST" duration-ms="84" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginButtonVisibleTest -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.LoginTest@c8c12ac]" started-at="2026-06-06T11:20:52 IST" name="mthd" finished-at="2026-06-06T11:20:52 IST" duration-ms="13" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.LoginTest.verifyForgotPasswordVisibleTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyForgotPasswordVisibleTest()[pri:6, instance:test.LoginTest@c8c12ac]" started-at="2026-06-06T11:20:52 IST" name="verifyForgotPasswordVisibleTest" finished-at="2026-06-06T11:20:52 IST" duration-ms="102" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyForgotPasswordVisibleTest -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.LoginTest@c8c12ac]" started-at="2026-06-06T11:20:52 IST" name="mthd" finished-at="2026-06-06T11:20:53 IST" duration-ms="5" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.LoginTest.verifyForgotLoginVisibleTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyForgotLoginVisibleTest()[pri:7, instance:test.LoginTest@c8c12ac]" started-at="2026-06-06T11:20:53 IST" name="verifyForgotLoginVisibleTest" finished-at="2026-06-06T11:20:53 IST" duration-ms="107" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyForgotLoginVisibleTest -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.LoginTest@c8c12ac]" started-at="2026-06-06T11:20:53 IST" name="mthd" finished-at="2026-06-06T11:20:53 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.LoginTest.verifyRegisterAccountVisibleTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyRegisterAccountVisibleTest()[pri:8, instance:test.LoginTest@c8c12ac]" started-at="2026-06-06T11:20:53 IST" name="verifyRegisterAccountVisibleTest" finished-at="2026-06-06T11:20:53 IST" duration-ms="57" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRegisterAccountVisibleTest -->
+        <test-method signature="verifyContinueButtonVisibleTest()[pri:9, instance:test.LoginTest@c8c12ac]" started-at="2026-06-06T11:20:53 IST" name="verifyContinueButtonVisibleTest" finished-at="2026-06-06T11:20:53 IST" duration-ms="38" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyContinueButtonVisibleTest -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.LoginTest@c8c12ac]" started-at="2026-06-06T11:20:53 IST" name="mthd" finished-at="2026-06-06T11:20:53 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.LoginTest.verifyContinueButtonVisibleTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.LoginTest@c8c12ac]" started-at="2026-06-06T11:20:54 IST" name="mthd" finished-at="2026-06-06T11:20:54 IST" duration-ms="11" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.LoginTest.validLoginTest(java.lang.String,java.lang.String) throws java.lang.InterruptedException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="validLoginTest(java.lang.String,java.lang.String)[pri:10, instance:test.LoginTest@c8c12ac]" started-at="2026-06-06T11:20:54 IST" name="validLoginTest" data-provider="loginData" finished-at="2026-06-06T11:21:00 IST" duration-ms="5591" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[AnnaBenny]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Anna123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validLoginTest -->
+        <test-method signature="clickcart()[pri:11, instance:test.LoginTest@c8c12ac]" started-at="2026-06-06T11:21:00 IST" name="clickcart" finished-at="2026-06-06T11:21:03 IST" duration-ms="2733" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickcart -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.LoginTest@c8c12ac]" started-at="2026-06-06T11:21:00 IST" name="mthd" finished-at="2026-06-06T11:21:00 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.LoginTest.clickcart()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+      </class> <!-- test.LoginTest -->
+      <class name="test.HomeTest">
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.HomeTest@1623b78d]" started-at="2026-06-06T11:20:49 IST" name="mthd" finished-at="2026-06-06T11:20:49 IST" duration-ms="5" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.HomeTest.pagetitletest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="pagetitletest()[pri:1, instance:test.HomeTest@1623b78d]" started-at="2026-06-06T11:20:49 IST" name="pagetitletest" finished-at="2026-06-06T11:20:49 IST" duration-ms="18" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- pagetitletest -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.HomeTest@1623b78d]" started-at="2026-06-06T11:20:49 IST" name="mthd" finished-at="2026-06-06T11:20:49 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.HomeTest.searchboxtest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="searchboxtest()[pri:2, instance:test.HomeTest@1623b78d]" started-at="2026-06-06T11:20:49 IST" name="searchboxtest" finished-at="2026-06-06T11:20:49 IST" duration-ms="82" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchboxtest -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.HomeTest@1623b78d]" started-at="2026-06-06T11:20:49 IST" name="mthd" finished-at="2026-06-06T11:20:49 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.HomeTest.loginregistertest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="loginregistertest()[pri:3, instance:test.HomeTest@1623b78d]" started-at="2026-06-06T11:20:49 IST" name="loginregistertest" finished-at="2026-06-06T11:20:49 IST" duration-ms="53" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginregistertest -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.HomeTest@1623b78d]" started-at="2026-06-06T11:20:49 IST" name="mthd" finished-at="2026-06-06T11:20:49 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.HomeTest.specialstest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="specialstest()[pri:4, instance:test.HomeTest@1623b78d]" started-at="2026-06-06T11:20:49 IST" name="specialstest" finished-at="2026-06-06T11:20:49 IST" duration-ms="57" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- specialstest -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.HomeTest@1623b78d]" started-at="2026-06-06T11:20:49 IST" name="mthd" finished-at="2026-06-06T11:20:49 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.HomeTest.accounttest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="accounttest()[pri:5, instance:test.HomeTest@1623b78d]" started-at="2026-06-06T11:20:49 IST" name="accounttest" finished-at="2026-06-06T11:20:49 IST" duration-ms="53" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- accounttest -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.HomeTest@1623b78d]" started-at="2026-06-06T11:20:49 IST" name="mthd" finished-at="2026-06-06T11:20:49 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.HomeTest.carttest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="carttest()[pri:6, instance:test.HomeTest@1623b78d]" started-at="2026-06-06T11:20:49 IST" name="carttest" finished-at="2026-06-06T11:20:49 IST" duration-ms="44" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- carttest -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.HomeTest@1623b78d]" started-at="2026-06-06T11:20:49 IST" name="mthd" finished-at="2026-06-06T11:20:49 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.HomeTest.checkouttest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="checkouttest()[pri:7, instance:test.HomeTest@1623b78d]" started-at="2026-06-06T11:20:49 IST" name="checkouttest" finished-at="2026-06-06T11:20:49 IST" duration-ms="46" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkouttest -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.HomeTest@1623b78d]" started-at="2026-06-06T11:20:49 IST" name="mthd" finished-at="2026-06-06T11:20:49 IST" duration-ms="7" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.HomeTest.bookstest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="bookstest()[pri:10, instance:test.HomeTest@1623b78d]" started-at="2026-06-06T11:20:49 IST" name="bookstest" finished-at="2026-06-06T11:20:49 IST" duration-ms="62" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bookstest -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.HomeTest@1623b78d]" started-at="2026-06-06T11:20:49 IST" name="mthd" finished-at="2026-06-06T11:20:49 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.HomeTest.linkcounttest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="linkcounttest()[pri:11, instance:test.HomeTest@1623b78d]" started-at="2026-06-06T11:20:49 IST" name="linkcounttest" finished-at="2026-06-06T11:20:49 IST" duration-ms="71" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- linkcounttest -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.HomeTest@1623b78d]" started-at="2026-06-06T11:20:49 IST" name="mthd" finished-at="2026-06-06T11:20:49 IST" duration-ms="6" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.HomeTest.clickLoginRegisterTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="clickLoginRegisterTest()[pri:12, instance:test.HomeTest@1623b78d]" started-at="2026-06-06T11:20:49 IST" name="clickLoginRegisterTest" finished-at="2026-06-06T11:20:52 IST" duration-ms="2607" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickLoginRegisterTest -->
+      </class> <!-- test.HomeTest -->
+      <class name="test.CartTest">
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.CartTest@6adbc9d]" started-at="2026-06-06T11:21:03 IST" name="mthd" finished-at="2026-06-06T11:21:03 IST" duration-ms="11" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.CartTest.verifyCartURLTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyCartURLTest()[pri:1, instance:test.CartTest@6adbc9d]" started-at="2026-06-06T11:21:03 IST" name="verifyCartURLTest" finished-at="2026-06-06T11:21:03 IST" duration-ms="41" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCartURLTest -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.CartTest@6adbc9d]" started-at="2026-06-06T11:21:03 IST" name="mthd" finished-at="2026-06-06T11:21:03 IST" duration-ms="13" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.CartTest.clickApparelTest() throws java.lang.InterruptedException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="clickApparelTest()[pri:2, instance:test.CartTest@6adbc9d]" started-at="2026-06-06T11:21:03 IST" name="clickApparelTest" finished-at="2026-06-06T11:21:06 IST" duration-ms="3694" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickApparelTest -->
+        <test-method signature="clickShoesTest()[pri:3, instance:test.CartTest@6adbc9d]" started-at="2026-06-06T11:21:06 IST" name="clickShoesTest" finished-at="2026-06-06T11:21:10 IST" duration-ms="3927" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickShoesTest -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.CartTest@6adbc9d]" started-at="2026-06-06T11:21:06 IST" name="mthd" finished-at="2026-06-06T11:21:06 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.CartTest.clickShoesTest() throws java.lang.InterruptedException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.CartTest@6adbc9d]" started-at="2026-06-06T11:21:10 IST" name="mthd" finished-at="2026-06-06T11:21:10 IST" duration-ms="5" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.CartTest.clickFirstShoeTest() throws java.lang.InterruptedException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="clickFirstShoeTest()[pri:4, instance:test.CartTest@6adbc9d]" started-at="2026-06-06T11:21:10 IST" name="clickFirstShoeTest" finished-at="2026-06-06T11:21:14 IST" duration-ms="3809" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickFirstShoeTest -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.CartTest@6adbc9d]" started-at="2026-06-06T11:21:14 IST" name="mthd" finished-at="2026-06-06T11:21:14 IST" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.CartTest.selectColourBlackTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="selectColourBlackTest()[pri:5, instance:test.CartTest@6adbc9d]" started-at="2026-06-06T11:21:14 IST" name="selectColourBlackTest" finished-at="2026-06-06T11:21:14 IST" duration-ms="239" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectColourBlackTest -->
+        <test-method signature="clickAddToCartTest()[pri:6, instance:test.CartTest@6adbc9d]" started-at="2026-06-06T11:21:14 IST" name="clickAddToCartTest" finished-at="2026-06-06T11:21:20 IST" duration-ms="5322" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickAddToCartTest -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.CartTest@6adbc9d]" started-at="2026-06-06T11:21:14 IST" name="mthd" finished-at="2026-06-06T11:21:14 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.CartTest.clickAddToCartTest() throws java.lang.InterruptedException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.CartTest@6adbc9d]" started-at="2026-06-06T11:21:20 IST" name="mthd" finished-at="2026-06-06T11:21:20 IST" duration-ms="13" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.CartTest.verifyCartTitleTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyCartTitleTest()[pri:7, instance:test.CartTest@6adbc9d]" started-at="2026-06-06T11:21:20 IST" name="verifyCartTitleTest" finished-at="2026-06-06T11:21:20 IST" duration-ms="112" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCartTitleTest -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.CartTest@6adbc9d]" started-at="2026-06-06T11:21:20 IST" name="mthd" finished-at="2026-06-06T11:21:20 IST" duration-ms="7" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.CartTest.verifyItemInCartTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyItemInCartTest()[pri:8, instance:test.CartTest@6adbc9d]" started-at="2026-06-06T11:21:20 IST" name="verifyItemInCartTest" finished-at="2026-06-06T11:21:20 IST" duration-ms="115" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyItemInCartTest -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.CartTest@6adbc9d]" started-at="2026-06-06T11:21:20 IST" name="mthd" finished-at="2026-06-06T11:21:20 IST" duration-ms="13" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.CartTest.clickCheckoutTest() throws java.lang.InterruptedException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="clickCheckoutTest()[pri:9, instance:test.CartTest@6adbc9d]" started-at="2026-06-06T11:21:20 IST" name="clickCheckoutTest" finished-at="2026-06-06T11:21:25 IST" duration-ms="5236" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickCheckoutTest -->
+      </class> <!-- test.CartTest -->
+      <class name="test.CheckoutTest">
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.CheckoutTest@4550bb58]" started-at="2026-06-06T11:21:25 IST" name="mthd" finished-at="2026-06-06T11:21:25 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.CheckoutTest.verifyCheckoutURLTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyCheckoutURLTest()[pri:1, instance:test.CheckoutTest@4550bb58]" started-at="2026-06-06T11:21:25 IST" name="verifyCheckoutURLTest" finished-at="2026-06-06T11:21:25 IST" duration-ms="25" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCheckoutURLTest -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.CheckoutTest@4550bb58]" started-at="2026-06-06T11:21:25 IST" name="mthd" finished-at="2026-06-06T11:21:25 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.CheckoutTest.verifyCheckoutTitleTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyCheckoutTitleTest()[pri:2, instance:test.CheckoutTest@4550bb58]" started-at="2026-06-06T11:21:25 IST" name="verifyCheckoutTitleTest" finished-at="2026-06-06T11:21:25 IST" duration-ms="83" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCheckoutTitleTest -->
+        <test-method signature="verifyProductVisibleTest()[pri:3, instance:test.CheckoutTest@4550bb58]" started-at="2026-06-06T11:21:25 IST" name="verifyProductVisibleTest" finished-at="2026-06-06T11:21:25 IST" duration-ms="49" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductVisibleTest -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.CheckoutTest@4550bb58]" started-at="2026-06-06T11:21:25 IST" name="mthd" finished-at="2026-06-06T11:21:25 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.CheckoutTest.verifyProductVisibleTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyShippingRateTest()[pri:4, instance:test.CheckoutTest@4550bb58]" started-at="2026-06-06T11:21:25 IST" name="verifyShippingRateTest" finished-at="2026-06-06T11:21:26 IST" duration-ms="41" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyShippingRateTest -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.CheckoutTest@4550bb58]" started-at="2026-06-06T11:21:25 IST" name="mthd" finished-at="2026-06-06T11:21:25 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.CheckoutTest.verifyShippingRateTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.CheckoutTest@4550bb58]" started-at="2026-06-06T11:21:26 IST" name="mthd" finished-at="2026-06-06T11:21:26 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.CheckoutTest.verifyPaymentMethodTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyPaymentMethodTest()[pri:5, instance:test.CheckoutTest@4550bb58]" started-at="2026-06-06T11:21:26 IST" name="verifyPaymentMethodTest" finished-at="2026-06-06T11:21:26 IST" duration-ms="30" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPaymentMethodTest -->
+        <test-method signature="verifyConfirmOrderVisibleTest()[pri:6, instance:test.CheckoutTest@4550bb58]" started-at="2026-06-06T11:21:26 IST" name="verifyConfirmOrderVisibleTest" finished-at="2026-06-06T11:21:26 IST" duration-ms="43" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyConfirmOrderVisibleTest -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.CheckoutTest@4550bb58]" started-at="2026-06-06T11:21:26 IST" name="mthd" finished-at="2026-06-06T11:21:26 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.CheckoutTest.verifyConfirmOrderVisibleTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:test.CheckoutTest@4550bb58]" started-at="2026-06-06T11:21:26 IST" name="mthd" finished-at="2026-06-06T11:21:26 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.CheckoutTest.clickConfirmOrderTest() throws java.lang.InterruptedException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="clickConfirmOrderTest()[pri:7, instance:test.CheckoutTest@4550bb58]" started-at="2026-06-06T11:21:26 IST" name="clickConfirmOrderTest" finished-at="2026-06-06T11:21:30 IST" duration-ms="4596" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickConfirmOrderTest -->
+      </class> <!-- test.CheckoutTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

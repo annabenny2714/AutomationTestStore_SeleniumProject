@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="test.HomeTest">
+        <methods>
+          <include name="pagetitletest"/>
+          <include name="teardown"/>
+          <include name="setup"/>
+          <include name="linkcounttest"/>
+          <include name="carttest"/>
+          <include name="clickLoginRegisterTest"/>
+          <include name="accounttest"/>
+          <include name="mthd"/>
+          <include name="checkouttest"/>
+          <include name="searchboxtest"/>
+          <include name="specialstest"/>
+          <include name="bookstest"/>
+          <include name="loginregistertest"/>
+        </methods>
+      </class> <!-- test.HomeTest -->
+      <class name="test.RegisterTest">
+        <methods>
+          <include name="teardown"/>
+          <include name="clickContinue2"/>
+          <include name="setup"/>
+          <include name="clickLogOff"/>
+          <include name="verifyRegistrationSuccess"/>
+          <include name="mthd"/>
+        </methods>
+      </class> <!-- test.RegisterTest -->
+      <class name="test.CartTest">
+        <methods>
+          <include name="verifyCartURLTest"/>
+          <include name="clickFirstShoeTest"/>
+          <include name="teardown"/>
+          <include name="clickAddToCartTest"/>
+          <include name="verifyCartTitleTest"/>
+          <include name="clickCheckoutTest"/>
+          <include name="setup"/>
+          <include name="clickApparelTest"/>
+          <include name="selectColourBlackTest"/>
+          <include name="clickShoesTest"/>
+          <include name="verifyItemInCartTest"/>
+          <include name="mthd"/>
+        </methods>
+      </class> <!-- test.CartTest -->
+      <class name="test.LoginTest">
+        <methods>
+          <include name="verifyContinueButtonVisibleTest"/>
+          <include name="verifyPageTitleTest"/>
+          <include name="verifyForgotLoginVisibleTest"/>
+          <include name="validLoginTest" invocation-numbers="0"/>
+          <include name="teardown"/>
+          <include name="setup"/>
+          <include name="verifyPasswordVisibleTest"/>
+          <include name="verifyRegisterAccountVisibleTest"/>
+          <include name="verifyForgotPasswordVisibleTest"/>
+          <include name="clickcart"/>
+          <include name="verifyLoginNameVisibleTest"/>
+          <include name="verifyLoginURLTest"/>
+          <include name="verifyLoginButtonVisibleTest"/>
+          <include name="mthd"/>
+        </methods>
+      </class> <!-- test.LoginTest -->
+      <class name="test.CheckoutTest">
+        <methods>
+          <include name="verifyCheckoutURLTest"/>
+          <include name="verifyShippingRateTest"/>
+          <include name="teardown"/>
+          <include name="verifyProductVisibleTest"/>
+          <include name="setup"/>
+          <include name="verifyConfirmOrderVisibleTest"/>
+          <include name="verifyCheckoutTitleTest"/>
+          <include name="mthd"/>
+          <include name="verifyPaymentMethodTest"/>
+          <include name="clickConfirmOrderTest"/>
+        </methods>
+      </class> <!-- test.CheckoutTest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
