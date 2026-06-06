@@ -38,7 +38,7 @@ public class BaseClass {
     public static ExtentTest test; 
     public static ExtentReports extent;
     
-   public int count = 5;
+   public int count = 6;
     @BeforeTest
     public void setup() {
     	
